@@ -4,7 +4,7 @@ import { defineConfig } from "vite";
 import tsconfigPaths from "vite-tsconfig-paths";
 
 export default defineConfig({
-    base: "/Projet-CAS-Cheikh/",
+    base: "/cassuarl-project/",
     plugins: [react(), tailwindcss(), tsconfigPaths()],
     build: {
         outDir: "dist",
