@@ -2,10 +2,13 @@ import { createFileRoute } from "@tanstack/react-router";
 import { ArrowRight, ArrowUpRight, Mail, MapPin, Phone } from "lucide-react";
 import hero from "@/assets/hero-port-dakar.jpg";
 import meeting from "@/assets/partnership-meeting.jpg";
+import directorPortrait from "@/assets/cheikh-ahmed-sene.jpg";
+import wechatQr from "@/assets/wechat-qr-cheikh.jpg";
 import { Header } from "@/components/site/Header";
 import { Reveal } from "@/components/site/Reveal";
 import { ContactForm } from "@/components/site/ContactForm";
 import { WhatsAppIcon } from "@/components/site/WhatsAppIcon";
+import { WeChatIcon } from "@/components/site/WeChatIcon";
 import { ACTIVITIES, ADDRESS, EMAIL, MAP_EMBED, NAV, NINEA, PHONES, RCCM, SLOGAN, WHATSAPP_DISPLAY, waLink } from "@/lib/contact";
 
 const logo = `${import.meta.env.BASE_URL}cas-logo.png`;
@@ -202,6 +205,73 @@ function Index() {
           </Reveal>
         </section>
 
+        {/* DIRECTOR */}
+        <section id="direction" className="bg-background py-24 lg:py-32">
+          <div className="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-12 lg:gap-16 lg:px-8">
+            <Reveal className="lg:col-span-4">
+              <img
+                src={directorPortrait}
+                alt="Cheikh Ahmed SENE, Directeur Général de CAS"
+                width={768}
+                height={1024}
+                loading="lazy"
+                className="aspect-[3/4] w-full object-cover object-top"
+              />
+            </Reveal>
+            <Reveal className="lg:col-span-8" delay={100}>
+              <p className="eyebrow">Notre dirigeant</p>
+              <h2 className="mt-5 text-4xl font-medium sm:text-5xl">CHEIKH AHMED SENE</h2>
+              <p className="mt-3 font-display text-lg text-muted-foreground">
+                Directeur Général – CAS | Corporate African Solutions SUARL
+              </p>
+              <p className="mt-8 font-display text-2xl font-light text-gold">
+                Un parcours, une vision, une ambition.
+              </p>
+              <div className="mt-8 space-y-5 leading-relaxed text-muted-foreground">
+                <p>
+                  Cheikh Ahmed SENE est un entrepreneur et dirigeant sénégalais dont le parcours s'inscrit dans une dynamique de développement des affaires, de leadership et de création de valeur.
+                </p>
+                <p>
+                  Fort d'une expérience professionnelle diversifiée dans le management, le développement commercial, la communication, la restauration et la coordination opérationnelle, il a développé une approche transversale de la gestion d'entreprise, associant vision stratégique, sens de l'organisation, leadership et culture du résultat.
+                </p>
+                <p>
+                  Au fil de ses expériences professionnelles, notamment dans les fonctions de management, de responsabilité commerciale et de coordination d'opérations, il a acquis une compréhension concrète des enjeux liés à la gestion des organisations, au développement des activités, à la relation client et à la conduite des équipes.
+                </p>
+                <p>
+                  Son parcours académique, marqué par des études en sociologie, en gestion des entreprises ainsi qu'en banque finance et assurance, a également contribué à enrichir sa compréhension des environnements économiques et organisationnels.
+                </p>
+                <p>
+                  En qualité de Directeur Général de CAS – Corporate African Solutions SUARL, il porte une ambition qui dépasse le cadre d'une activité commerciale traditionnelle : construire une entreprise structurée, évolutive et ouverte sur les opportunités économiques internationales.
+                </p>
+                <p>
+                  CAS développe une vocation multisectorielle couvrant notamment le commerce général, l'import-export, le négoce, la distribution, le commerce électronique, la logistique, les services aux entreprises et les partenariats commerciaux.
+                </p>
+                <p>
+                  Sa vision repose sur la création de passerelles entre les marchés africains et internationaux, la valorisation des opportunités économiques et la construction de relations d'affaires durables.
+                </p>
+                <p>
+                  Convaincu que la réussite entrepreneuriale repose autant sur la vision que sur la capacité d'exécution, Cheikh Ahmed SENE accorde une importance particulière à la crédibilité, à l'intégrité, à la discipline, à l'innovation et à la qualité des partenariats.
+                </p>
+                <div className="border-l border-gold pl-5">
+                  <h3 className="font-display text-xl font-medium text-foreground">Sa vision à long terme</h3>
+                  <p className="mt-3">
+                    Son ambition est de faire de CAS une entreprise de référence au Sénégal, appelée à étendre progressivement son rayonnement à l'échelle panafricaine et internationale.
+                  </p>
+                  <p className="mt-4">
+                    Il entend contribuer à l'émergence d'un groupe diversifié, capable de développer des activités complémentaires, de créer de nouvelles opportunités économiques et d'établir des partenariats stratégiques au-delà des frontières.
+                  </p>
+                </div>
+                <p>
+                  Sa conviction : construire aujourd'hui une organisation capable de créer de la valeur durable demain.
+                </p>
+                <p className="font-display text-lg font-medium text-foreground">
+                  CAS – Connecting Africa to Global Opportunities.
+                </p>
+              </div>
+            </Reveal>
+          </div>
+        </section>
+
         {/* CONTACT */}
         <section id="contact" className="bg-secondary py-24 lg:py-32">
           <div className="mx-auto grid max-w-7xl gap-14 px-5 lg:grid-cols-12 lg:px-8">
@@ -272,6 +342,28 @@ function Index() {
             <a href={waLink()} {...ext} className="mt-6 inline-flex items-center gap-2 bg-whatsapp px-5 py-3 text-sm font-semibold text-whatsapp-foreground">
               <WhatsAppIcon className="h-4 w-4" /> WhatsApp
             </a>
+            <div className="mt-8 border-t border-ink-foreground/15 pt-6">
+              <div className="flex items-center gap-3">
+                <WeChatIcon className="h-10 w-10 shrink-0" />
+                <div>
+                  <p className="font-display text-sm font-medium">WeChat</p>
+                  <p className="mt-1 text-xs text-ink-foreground/70">Retrouvez-nous sur WeChat</p>
+                </div>
+              </div>
+              <div className="mt-4 max-w-72 overflow-hidden bg-white p-2">
+                <img
+                  src={wechatQr}
+                  alt="QR code WeChat de Cheikh Ahmed SENE"
+                  width={768}
+                  height={1024}
+                  loading="lazy"
+                  className="block h-auto w-full"
+                />
+              </div>
+              <p className="mt-3 max-w-72 text-xs leading-relaxed text-ink-foreground/70">
+                Scannez le QR code pour échanger avec nous.
+              </p>
+            </div>
           </div>
         </div>
         <div className="mx-auto mt-16 grid max-w-7xl grid-cols-1 items-center gap-4 border-t border-ink-foreground/15 px-5 pt-8 text-xs text-ink-foreground/60 sm:grid-cols-[1fr_auto_1fr] lg:px-8">
